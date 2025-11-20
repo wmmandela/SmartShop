@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SmartStore</string>
+    <string name="order_id_format">Order ID: %s</string>
+    <string name="customer_format">Customer: %s</string>
+    <string name="total_format">Total: KES %d</string>
+    <string name="address_format">Address: %s</string>
+    <string name="mpesa_code_format">Mpesa Code: %s</string>
+    <string name="status_format">Status: %s</string>
+</resources>

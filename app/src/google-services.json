@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "860215956042",
+    "project_id": "we-in-e-ma",
+    "storage_bucket": "we-in-e-ma.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860215956042:android:65f5e80ec7bbb2234eccb3",
+        "android_client_info": {
+          "package_name": "com.example.SmartStore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj_cbdI3JThLUNwJ8gYBQo0AlKF65QnAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860215956042:android:40bd6b2f2efee0854eccb3",
+        "android_client_info": {
+          "package_name": "com.example.smartstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj_cbdI3JThLUNwJ8gYBQo0AlKF65QnAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
